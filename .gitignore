@@ -234,3 +234,8 @@ data/**
 !data/**/
 !data/raw/counsel-chat.metadata.json
 !data/**/.gitkeep
+# hand labels hold only answerIds and codes (no text), so they are versioned
+!data/labels/human.json
+# LLM answers and judge labels cost money and can't be re-made once a model is retired; they hold no dataset text
+!data/processed/llm_answers.json
+!data/labels/judge_*.json

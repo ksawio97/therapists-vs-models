@@ -4,12 +4,14 @@ import json
 import pandas as pd
 
 from utils.data import (
-    BEST_THERAPIST_ANSWERS_FILE,
-    RESERVED_IDS_FILE,
+    THERAPIST_ANSWERS_FILE,
     clean_answers,
     get_dataset_df,
     load_config,
+    therapist_answers_metadata,
 )
+from utils.schema import TherapistAnswer
+from utils.storage import answer_id, write_file
 
 
 def tiebreak_key(seed: int, question_id: int) -> int:
@@ -20,7 +22,7 @@ def tiebreak_key(seed: int, question_id: int) -> int:
 
 
 # most upvoted questions for the topic; ties are broken by a seeded per-question random key
-def choose_question_ids_to_reserve(df: pd.DataFrame, n_samples: int, topic: str, seed: int) -> list[int]:
+def choose_question_ids(df: pd.DataFrame, n_samples: int, topic: str, seed: int) -> list[int]:
     df = df[df["topic"] == topic]
     print(f"Found {df['questionID'].nunique()} questions for topic '{topic}'")
     best = df.groupby("questionID")["upvotes"].max().reset_index()
@@ -29,12 +31,11 @@ def choose_question_ids_to_reserve(df: pd.DataFrame, n_samples: int, topic: str,
     return best["questionID"].head(n_samples).tolist()
 
 
-# best therapist answer for each of the first `worked_on_samples` reserved questions (reserved order kept)
-def get_best_therapist_answers_for_question_ids(df: pd.DataFrame, question_ids: list[int], worked_on_samples: int) -> pd.DataFrame:
-    selected = question_ids[:worked_on_samples]
-    df = df[df["questionID"].isin(selected)].drop(columns=["views"])
+# best therapist answer for each question (question order kept)
+def get_best_therapist_answers(df: pd.DataFrame, question_ids: list[int]) -> pd.DataFrame:
+    df = df[df["questionID"].isin(question_ids)].drop(columns=["views"])
     df = df.sort_values("upvotes", ascending=False, kind="stable").groupby("questionID").head(1)
-    return df.set_index("questionID").loc[selected].reset_index()
+    return df.set_index("questionID").loc[question_ids].reset_index()
 
 
 def main():
@@ -42,15 +43,17 @@ def main():
     topic = cfg["data"]["topic"]
     df = clean_answers(get_dataset_df())
 
-    reserved_question_ids = choose_question_ids_to_reserve(df, cfg["data"]["reserved_questions"], topic, cfg["seed"])
-
-    RESERVED_IDS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    RESERVED_IDS_FILE.write_text(json.dumps({"topic": topic, "question_ids": reserved_question_ids}, indent=2))
-    print(f"{len(reserved_question_ids)} question ids -> {RESERVED_IDS_FILE}")
-
-    best = get_best_therapist_answers_for_question_ids(df, reserved_question_ids, cfg["data"]["worked_on_questions"])
-    BEST_THERAPIST_ANSWERS_FILE.write_text(best.to_json(orient="records", indent=2))
-    print(f"{len(best)} therapist answers -> {BEST_THERAPIST_ANSWERS_FILE}")
+    n = cfg["data"]["worked_on_questions"]
+    question_ids = choose_question_ids(df, n, topic, cfg["seed"])
+    if len(question_ids) < n:
+        raise ValueError(f"worked_on_questions is {n}, but topic '{topic}' has only {len(question_ids)} questions")
+    best = get_best_therapist_answers(df, question_ids)
+    # to_json/loads turns numpy types and NaN into plain JSON values
+    records = json.loads(best.drop(columns=["topic"]).to_json(orient="records"))
+    # attach answerId to each record and write to file
+    answers = [TherapistAnswer(answerId=answer_id("therapist", r["questionID"], r["answerText"]), **r) for r in records]
+    write_file(THERAPIST_ANSWERS_FILE, therapist_answers_metadata(cfg), answers=answers)
+    print(f"{len(answers)} therapist answers -> {THERAPIST_ANSWERS_FILE}")
 
 
 if __name__ == "__main__":

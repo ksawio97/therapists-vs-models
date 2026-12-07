@@ -47,6 +47,7 @@ Each answer gets 0/1 for every code; an answer with no school elements is a vali
 configs/    rubric and experiment settings (incl. topic filter)
 prompts/    prompts for generation and judging
 src/        pipeline: download → sample → generate → judge → agreement → analyze
+data/       raw/ (downloaded), processed/ (sampled + generated answers), labels/ (human and judge labels)
 notebooks/  exploration and final plots
 results/    figures and tables
 ```
@@ -67,6 +68,10 @@ python src/agreement.py
 python src/analyze.py
 ```
 
+## Data files
+
+All outputs share one JSON format and are joined on `answerId`. See [DATA_SCHEMA.md](DATA_SCHEMA.md) for the folder layout and every field.
+
 ## Results
 
 _Coming soon._
@@ -83,7 +88,7 @@ _Coming soon._
 
 ## Ethics
 
-The questions describe personal difficulties. This repo does not quote long passages or name therapists. Examples are paraphrased. Data is downloaded by script and not committed.
+The questions describe personal difficulties. This repo does not quote long passages or name therapists. Examples are paraphrased. The dataset and therapist answers are downloaded by script and not committed; only generated LLM answers, labels and judge labels are (see [DATA_SCHEMA.md](DATA_SCHEMA.md)).
 
 ## Author
 
