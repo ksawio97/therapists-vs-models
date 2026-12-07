@@ -1,4 +1,5 @@
 import argparse
+import logging
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -15,6 +16,9 @@ def main():
     parser.add_argument("--limit", type=int, help="only the first N questions (with --test: generation_test.n_questions)")
     args = parser.parse_args()
 
+    # libraries stay at WARNING (httpx logs every request at INFO); our own logs, incl. API retries, at INFO
+    logging.basicConfig(format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
+    logging.getLogger("utils").setLevel(logging.INFO)
     load_dotenv()  # API keys from .env
     cfg = load_config()
     topic = cfg["data"]["topic"]
