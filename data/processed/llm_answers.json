@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "schemaVersion": 1,
+    "kind": "answers",
+    "source": "llm",
+    "topic": "depression",
+    "seed": 42,
+    "datasetSha256": "898eea76bdece742d8a34fda91442c358da347090e22045989f175cf064406f2",
+    "model": "gemini-4-hydrogen",
+    "temperature": 1.0,
+    "promptFile": "prompts/generate_answer_v1.txt",
+    "promptSha256": "40046abebfee5d6c0ddd5519915d4ef78423700c5bbebd00221ba5af55386311",
+    "createdAt": "2026-12-08T09:58:10.393525+00:00"
+  },
+  "answers": [
+    {
+      "answerId": "llm-26-31bdc058",
+      "questionID": 26,
+      "targetWords": 220,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It makes complete sense that you are feeling sad all the time if you feel trapped and controlled by your family. Every person has a fundamental need for independence, self-expression, and the freedom to grow into who they are meant to be. When the people closest to you restrict that growth, it can lead to deep frustration, resentment, and a heavy, lingering sadness. Living or constantly interacting in an environment where you do not feel heard or respected is emotionally exhausting, and your feelings are a very natural response to feeling suffocated.\n\nAt the same time, feeling sad all the time can sometimes be a sign of depression or emotional burnout, especially when you are carrying that much stress every day without a reliable outlet. You do not have to handle or figure out all of this alone. If you are able to, consider reaching out to a therapist, a doctor, or a counselor at school or work. Talking to a neutral person outside of your family can give you a safe space to process your emotions and help you build healthy boundaries.\n\nIn the meantime, try to find small pockets of freedom for yourself, whether through journaling, personal hobbies, or spending time with supportive friends who let you be yourself. You deserve room to grow and feel hopeful about your future.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T09:58:10.393502+00:00"
+    },
+    {
+      "answerId": "llm-139-90edcf8e",
+      "questionID": 139,
+      "targetWords": 242,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It makes complete sense that you are feeling this way given what you have been through. Being abruptly left without closure leaves a deep wound, and your mind is naturally trying to protect you from experiencing that kind of shock and pain again. There is nothing inherently wrong with you for reacting this way; rather, your brain has become overly sensitive to any sign that someone might be pulling away. When someone you care about is busy, your past hurt fills in the blanks and convinces you that they are rejecting you, even when you logically know they just have other things going on.\n\nA good place to start is practicing a pause when that heavy, depressed feeling hits. Remind yourself gently that someone being unavailable right now is about their schedule, not your worth. Try writing down those anxious thoughts and challenging them with evidence from times those people showed up for you. It can also help to build a small routine of comforting activities specifically for moments when you are alone, so your mood is not entirely tied to someone else's availability.\n\nSince these wounds run deep, working with a therapist could be a supportive next step. A professional can help you process that unresolved grief, create your own sense of closure, and guide you toward feeling more secure in your connections. Healing takes patience, so try to treat yourself with the same kindness you offer the people you care about.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T09:58:33.114470+00:00"
+    },
+    {
+      "answerId": "llm-76-cdd240a8",
+      "questionID": 76,
+      "targetWords": 231,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am so sorry you are going through this while already carrying the heavy weight of severe depression. It makes complete sense that his constant indecision is making things worse for you. Living in emotional limbo for nine months would destabilize anyone, and you deserve real stability and genuine support right now.\n\nTo answer your question directly, you do not have to agree with his decision, like it, or pretend it is fair. Often, when people say you have to respect their decision, what they really mean is that you cannot force them to stay. Acknowledging that he has the autonomy to walk away is different from approving of how he is treating you. You are allowed to feel hurt, angry, and abandoned by his inability to show up for you in your very hardest moments.\n\nWhat is especially unfair is him constantly changing his mind. That unpredictability keeps your nervous system completely on edge every single night. While you cannot control whether he chooses to stay or go, you do have a say in how much longer you allow this uncertainty to hurt you. It may help to lean heavily on a therapist, doctor, or trusted friends and family right now, and even consider setting a boundary around his mixed signals so you can focus on your own healing. Your recovery simply cannot wait for him to make up his mind.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T09:59:17.349651+00:00"
+    },
+    {
+      "answerId": "llm-51-70d10847",
+      "questionID": 51,
+      "targetWords": 211,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It makes complete sense that you feel this way, because self-harm genuinely mimics the cycle of an addiction in both your brain and your behavior. When you experience overwhelming emotional pain, your brain looks for a fast way to relieve that distress. Physical injury triggers the release of endorphins, which are your body's natural painkillers and mood lifters. This creates a temporary sense of calm or numbness, teaching your brain that self-harm is a quick fix for emotional overload.\n\nOver time, this forms a very strong habit loop. Even after you stop for a while, that familiar pathway in your brain remains. When you see something sad or depressing, your brain automatically recognizes the emotional discomfort and triggers a craving for the relief it remembers getting before. That sudden urge is simply a deeply ingrained coping mechanism activating, not a personal failure on your part. Because it functions so much like a habit or addiction, breaking free takes time and patience. You essentially have to gently teach your brain new ways to process heavy feelings without relying on that old route. Reaching out to a therapist, a support line, or someone you trust can help you build safer coping tools so that those difficult triggers gradually lose their power over time.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T09:59:40.699540+00:00"
+    },
+    {
+      "answerId": "llm-126-f04c2731",
+      "questionID": 126,
+      "targetWords": 215,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am so sorry you are going through this intense pain. What he did after you hurt yourself was deeply cruel and confusing, and it makes complete sense that you feel shattered. When you spend two years in a relationship where you are each other’s entire world, your brain builds a powerful attachment. You do not stop loving someone overnight just because they hurt you, especially without friends or an outside support system to lean on. Still loving him does not mean you are weak; it just means your feelings were real and you are grieving.\n\nPlease know that his hurtful words about your appearance and his behavior reflect his own character, not your worth or beauty. You were good enough, and you deserve honesty and care. Letting go of this love starts with creating real distance. Cutting off contact with him is crucial so he cannot keep playing with your emotions when you are vulnerable.\n\nMost importantly, because you recently hurt yourself and are carrying this heavy grief alone, seeing a therapist is a very good idea. You do not have to wait to ask for help. A therapist can offer a safe space to heal and build a support system, and please reach out to a helpline if you feel like hurting yourself again.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:00:04.356128+00:00"
+    },
+    {
+      "answerId": "llm-13-ded2b0e9",
+      "questionID": 13,
+      "targetWords": 246,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It is completely understandable to feel down when the days get shorter and the weather turns gloomy, as reduced sunlight can disrupt your internal clock and lower serotonin levels. One of the most effective ways to push back against the winter blues is to maximize your exposure to natural light. Try to get outside for a walk during the brightest part of the day, even if it is cold or overcast, because outdoor light is much stronger than indoor lighting. You might also look into a light therapy box designed for seasonal mood shifts, using it for about twenty to thirty minutes each morning while you have breakfast or read.\n\nRegular physical movement is another powerful tool, since exercise releases endorphins and helps regulate your mood, whether that means bundling up for a brisk walk or finding an indoor workout you enjoy. Keeping a steady daily routine with consistent sleep and wake times also supports your body's natural rhythms. When the weather makes you want to isolate, make a gentle effort to stay socially connected with friends or family, even through brief phone calls or cozy indoor get-togethers. Some people also benefit from asking a doctor to check their vitamin D levels during the colder months.\n\nFinally, if you find that the sadness persists for weeks, disrupts your daily functioning, or feels overwhelming, consider reaching out to a healthcare provider or therapist for extra support, as targeted treatments like counseling or medication can make a meaningful difference.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:00:15.821741+00:00"
+    },
+    {
+      "answerId": "llm-20-0d9792c3",
+      "questionID": 20,
+      "targetWords": 97,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "While nobody online can give you an official diagnosis, what you are describing sounds really heavy and definitely deserves attention. Pulling away from friends for weeks, staying isolated at home, and having thoughts that you are not worth knowing are all very common signs of depression. It is understandable that your family is concerned. The best way to know for sure is to talk with a doctor or a counselor at your college. Reaching out can feel tough right now, but you deserve support, and talking to someone can really help you start to feel much better.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:02:30.066808+00:00"
+    },
+    {
+      "answerId": "llm-0-b797c03a",
+      "questionID": 0,
+      "targetWords": 172,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "You definitely do not have too many issues for counseling. In fact, many people come to therapy carrying a whole lifetime of overlapping experiences, just like you are. A history of sexual abuse, surviving breast cancer, chronic insomnia, depression, and anxiety often connect deeply to one another, so addressing them with a professional actually makes a lot of sense. \n\nYou do not have to tackle everything all at once. A good counselor will help you go at your own pace, figure out what feels most urgent right now, and build a safe space where you can gently unpack things one step at a time. It is also wonderful that you have a happy marriage of nearly 35 years, as having that steady support in your corner can be a huge asset as you begin this work. Consider looking for a trauma-informed therapist who has experience with medical trauma and mood disorders. You have survived so much already, and you deserve a supportive place to finally process it all and find some real relief.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:03:05.805794+00:00"
+    },
+    {
+      "answerId": "llm-100-3bd3dd77",
+      "questionID": 100,
+      "targetWords": 144,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It is completely understandable to feel deeply discouraged when you are unhappy with your body and want to make a change. Wanting to lose weight can easily turn into a cycle of frustration, especially when depression drains your energy and makes healthy habits feel impossible to start. Try to be gentle with yourself right now. Focusing on harsh diets or extreme goals often worsens feelings of failure and sadness. Instead, consider shifting your focus slightly toward taking care of your mental health first. Small, manageable acts of self-care, like a short walk outside or eating one nourishing meal, can slowly lift your mood without overwhelming you. Remember that your worth is not tied to a number on a scale. If these heavy feelings persist, talking with a doctor or mental health professional can give you safe, personalized support for your mood and physical goals.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:04:38.579366+00:00"
+    },
+    {
+      "answerId": "llm-52-7e3d8b6b",
+      "questionID": 52,
+      "targetWords": 165,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It is actually much more common than you might think to seek out sadness, and it does not mean there is anything twisted about you. Often, what feels like craving depression is really a search for comfort, control, or emotional release. If you are used to feeling down, sadness can become a familiar and predictable space. Strangely, feeling happy or content can sometimes feel uncomfortable or risky because you might worry it will not last. By intentionally triggering sadness through music or stories, your brain gets to feel intense emotions on your own terms, giving you a sense of control over them. Sad media can also act as a safe outlet, helping you process unspoken stress or feel validated without having to explain yourself to anyone. Focusing on the negative can similarly act as a shield against future disappointment. If you notice this pattern keeping you stuck or hurting your daily life, gently exploring what comfort that sadness provides with a therapist could be really helpful.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-08T10:04:50.047414+00:00"
+    },
+    {
+      "answerId": "llm-22-613fad8e",
+      "questionID": 22,
+      "targetWords": 137,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It sounds exhausting to carry all this stress and anxiety while feeling completely unheard. When the people closest to you dismiss your experiences, it makes sense that you feel isolated and unable to trust anyone. With your friends, try being very direct before opening up by asking if they have the capacity to just listen to you right now. Sometimes peers do not realize how much you are struggling, especially if you are always the one supporting them. Regarding your parents, generational differences can create huge barriers, and unfortunately you cannot force them to take you seriously. If home does not feel safe for your identity or mental health, consider looking elsewhere for support. A school counselor, therapist, or an online LGBTQ+ youth support group can provide the genuine validation and safe listening space you truly deserve.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:54:08.407783+00:00"
+    },
+    {
+      "answerId": "llm-4-2a186340",
+      "questionID": 4,
+      "targetWords": 361,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It makes complete sense that you are feeling worried and heartbroken right now. Watching someone you love struggle is incredibly painful, especially when you want to support them and stay together.\n\nFirst, it helps to understand what she might be experiencing. When someone quits drinking, their brain and body go through a massive adjustment. Alcohol often masks underlying sadness or anxiety, and once it is removed, those feelings can rush to the surface all at once. Early sobriety also disrupts brain chemistry, which commonly triggers intense depression, exhaustion, and hopelessness. It is also very common for people in early recovery to suddenly want to move away. Sometimes they feel overwhelmed by triggers in their current environment, or they hope a new place will fix how awful they feel inside.\n\nThe best thing you can do right now is offer a steady, nonjudgmental presence. Let her know you hear how much pain she is in and that she does not have to carry it alone. Avoid arguing about moving or trying to talk her out of her feelings, as that can make her feel pressured or misunderstood. Instead, gently share how you feel using calm, caring language. You can tell her that you care deeply, want her to stay, and want to support her through this difficult transition, while still respecting her independence. Simple, practical support helps too, like handling small daily chores or spending quiet, low-pressure time together without expecting her to put on a happy face.\n\nDuring a quiet moment when she feels open to talking, you might gently suggest waiting before making major life decisions. In recovery spaces, people are often encouraged to give their minds and bodies time to stabilize before moving, because emotions fluctuate so sharply in the beginning.\n\nFinally, please encourage her to connect with a doctor, therapist, or recovery group. Post-drinking depression can be heavy and sometimes unsafe, and professional care can make a real difference. Make sure you are taking care of yourself too, and lean on your own support system while you navigate this. Joining a support group for loved ones can also give you steady guidance and comfort during this uncertain time.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:54:47.746776+00:00"
+    },
+    {
+      "answerId": "llm-75-8a191e27",
+      "questionID": 75,
+      "targetWords": 191,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am so sorry you are carrying this weight alone, especially after being dismissed when you tried to reach out before. Your exhaustion is completely valid, and needing help does not make you ungrateful.\n\nBecause a face-to-face talk turned into an argument last time, consider writing a letter or an email instead. This prevents an immediate defensive reaction and gives them time to absorb your words. Frame it around your health and your future, rather than just your feelings. You might say that you have been struggling with a persistent medical issue that is making it hard to function, and that you want to get professional support now so you can build a stable, healthy life. Be clear about what you need, such as financial help for a few doctor visits or therapy sessions.\n\nAt the same time, try to protect your emotional energy by preparing a backup plan in case they still do not understand. As a legal adult, you might look into sliding-scale community clinics, university training clinics, or local support groups that offer free or very low-cost care. You deserve real support, regardless of how your parents react.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:54:58.064838+00:00"
+    },
+    {
+      "answerId": "llm-24-aa27c892",
+      "questionID": 24,
+      "targetWords": 128,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Leaving a long, abusive marriage and moving to a new state takes incredible courage, even if you feel broken right now. Working as a server while you rebuild is not a failure; it shows your survival and strength. Prolonged emotional abuse erodes your self-worth, making you forget the capable general manager and happy person you are beneath the trauma. Because your ex enjoys your struggle, cutting contact completely is vital so he cannot hurt you anymore. Try replacing self-pity with patience for your healing. Consider contacting a local domestic abuse center or a therapist who understands narcissistic abuse, as they often offer affordable support and can help you connect with others. You have already survived the hardest part, and with time and support, you will reclaim your spirit.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:55:30.643137+00:00"
+    },
+    {
+      "answerId": "llm-137-3302ba82",
+      "questionID": 137,
+      "targetWords": 78,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Navigating depression and anxiety in a relationship requires open, compassionate communication from both partners. Be honest about your needs and limits, and remember that mental health symptoms are not personal rejections. Whether you are experiencing the illness or supporting someone who is, establish healthy boundaries so neither person acts as a therapist. Encourage professional treatment and maintain outside support systems. Practicing patience and prioritizing your own wellness helps both partners stay resilient and connected through the hardest moments.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:55:42.731645+00:00"
+    },
+    {
+      "answerId": "llm-10-0106058f",
+      "questionID": 10,
+      "targetWords": 70,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Feeling empty and numb can be really unsettling, and it is often your mind's way of protecting you from stress or burnout. Try not to pressure yourself to suddenly feel big emotions. Instead, start small by engaging your senses, like taking a warm shower, listening to music, or stepping outside. Gentle routines and staying connected with someone you trust can also help. If it continues, consider reaching out to a doctor or therapist.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:56:01.497287+00:00"
+    },
+    {
+      "answerId": "llm-129-e3e834c9",
+      "questionID": 129,
+      "targetWords": 80,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Yes, an intense episode of distress can last 10 to 15 minutes, though clinicians often identify that timeframe as a panic attack or acute emotional overwhelm rather than a mental breakdown. Mental breakdown is not a formal medical diagnosis, and it usually describes a longer period where stress makes daily functioning difficult. However, short episodes can still feel terrifying and exhausting. If you experienced this, consider speaking with a doctor or mental health professional to explore what triggered it and learn coping strategies.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:56:05.434210+00:00"
+    },
+    {
+      "answerId": "llm-1-d17226fc",
+      "questionID": 1,
+      "targetWords": 67,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I'm sorry you are dealing with this. In the US, under the Fair Housing Act, anxiety and depression can qualify as disabilities, and your manager cannot decide if you are disabled enough. Ensure your doctor's letter states your condition limits a major life activity and the dog helps your symptoms. Put your request in writing. If they still refuse, contact HUD or a local fair housing agency.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:57:47.125110+00:00"
+    },
+    {
+      "answerId": "llm-45-aebf5e7e",
+      "questionID": 45,
+      "targetWords": 380,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am so sorry you and your husband are going through this. Watching someone you love survive a suicide attempt and navigate the aftermath is exhausting and terrifying. What you are describing, with anger right after discharge, a wonderful period, and now a return to depression and hopelessness, is actually very common. Coming home from the hospital often brings feelings of shame or loss of control, which can surface as anger. That is sometimes followed by temporary relief or a burst of energy before the underlying depression settles back in.\n\nBecause he is feeling hopeless again, safety remains the top priority. Gently ask him directly if he is having thoughts of suicide again. Asking does not put the idea in his head, and it shows him he can be honest with you. Review any safety plan he received at discharge, and ensure lethal means like medications or weapons are secured. If you are worried he might act on his thoughts, contact his doctors immediately, call or text 988 if you are in the US or Canada, or use your local crisis line or emergency services.\n\nIt is also very important to reconnect with his mental health providers right away. Recovery after an attempt is rarely linear, and this dip often signals that his medication or therapy needs adjusting. If he feels too paralyzed to reach out, offer to sit with him while he calls, or ask if you can contact his care team to share what you are seeing.\n\nDay to day, focus on being a steady, calm presence rather than trying to fix his pain. When someone feels hopeless, cheerleading can unintentionally make them feel more isolated. Telling him you are not going anywhere and that you are in this together often helps more than advice. Gentle structure, like sharing a quiet meal or stepping outside together for a few minutes, can provide grounding without feeling demanding.\n\nFinally, please take care of yourself. Supporting a spouse after a crisis is a heavy burden, and you cannot pour from an empty cup. Consider finding your own therapist, leaning on trusted friends, or joining a support group for loved ones, so you have a safe space to process your own fear, grief, and exhaustion.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:58:14.404425+00:00"
+    },
+    {
+      "answerId": "llm-106-bdb5c957",
+      "questionID": 106,
+      "targetWords": 72,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am really sorry you are going through this. Being called names hurts, and it makes complete sense that you feel exhausted. Telling someone was a brave step. When those awful thoughts show up, try to stay near someone you trust and focus on getting through just one moment at a time. Please reach out to a counselor, doctor, or a crisis helpline right away if you feel unsafe. You deserve support.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:58:33.207909+00:00"
+    },
+    {
+      "answerId": "llm-14-2e0626ac",
+      "questionID": 14,
+      "targetWords": 85,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Yes, you can change how you feel, because worthlessness is a symptom of deep pain and exhaustion, not a fact about you. Lack of sleep makes these heavy thoughts much louder, leaving you too drained to take action. You do not need to fix everything at once. Start small by talking to a doctor or counselor about your sleep and these thoughts. Even without plans to hurt yourself, feeling like you shouldn't be here deserves support. Taking one tiny step today can begin that shift.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:59:03.917342+00:00"
+    },
+    {
+      "answerId": "llm-110-77cd69c9",
+      "questionID": 110,
+      "targetWords": 119,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "Hearing persistent voices can be terrifying and exhausting, but please know you are not alone and this does not mean you are losing your mind. Yes, these experiences can quiet down, become manageable, or stop completely with the right medical support and care. Certain medications, dosage changes, or stopping prescriptions can indeed cause voices as a side effect. The best step right now is to contact a doctor or mental health professional promptly. They can review your medications safely and help identify what is causing this. Do not stop taking any prescribed medication suddenly without medical advice. If you ever feel overwhelmed or unsafe, please reach out to a trusted friend, crisis hotline, or emergency services right away.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-09T10:59:13.749859+00:00"
+    }
+  ]
+}
