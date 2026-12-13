@@ -36,10 +36,11 @@ Each school is taken from one published source; every code points to the exact i
 | Freud (psychodynamic) | Comparative Psychotherapy Process Scale, PI subscale ([Hilsenroth et al., 2005](https://doi.org/10.1037/0033-3204.42.3.340); [scoring manual](https://supp.apa.org/psycarticles/supplemental/0033-3204.42.3.340/pst_hilsenroth0110_web_supplement.pdf)) | 4 |
 | Adler | StatPearls: *Adlerian Therapy* ([PubMed](https://pubmed.ncbi.nlm.nih.gov/38261699/)) | 4 |
 | Frankl | Meaning-Centered Psychotherapy ([Breitbart, 2015](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC4F6E5A2AE335EA5F960BA296E877C3/S1478951515001133a.pdf/creating-your-soul-in-every-moment-meaning-creativity-and-attitude.pdf); [Breitbart et al., 2012, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3646315/table/T1)) | 4 |
+| Comparison: cognitive-behavioral | Comparative Psychotherapy Process Scale, CB subscale (same source as Freud) | 3 |
 
-Related items from each source are grouped into 4 broad codes per school, to keep hand-labelling manageable and the schools comparable.
+Related items from each source are grouped into a few codes, to keep hand-labelling manageable. The comparison group is not one of the three schools: it shows what an answer does when it uses none of them. Elements that ordinary supportive advice would also score (e.g. encouragement) are left out, even when a school considers them central. Some schools are still easier to score than others, so therapists and LLMs are compared within a school, not one school with another.
 
-Each answer gets 0/1 for every code; an answer with no school elements is a valid result. Only the Freud codes come from a validated rating instrument; Adler and Frankl codes come from a clinical reference and a therapy manual. See `configs/rubric.yaml` for definitions and references.
+Each answer gets 0/1 for every code; an answer with no school elements is a valid result. Only the Freud and comparison codes come from a validated rating instrument; Adler and Frankl codes come from a clinical reference and a therapy manual. See `configs/rubric.yaml` for definitions and references.
 
 ## Project structure
 

@@ -1,15 +1,36 @@
-# Rubric: elements of the three Viennese schools (Freud, Adler, Frankl)
+# Rubric: elements of the three Viennese schools (Freud, Adler, Frankl),
+# plus a cognitive-behavioral comparison group
 #
 # Each school is taken from ONE published source. Codes are grouped into
-# 4 broad codes per school (12 total) to keep hand-labelling manageable.
+# 4 codes per school and 3 comparison codes (15 total) to keep hand-labelling manageable.
 # Every code lists in `refs` the exact items / sections of the source it merges,
 # so it can be checked. Definitions are short paraphrases, not quotes.
 #
 # Scoring: each answer gets 0 or 1 for every code.
 # Score 1 only when the element is clearly present in the answer text.
-# All zeros is a valid result (the answer uses none of the three schools).
+# When unsure, score 0 and say why in the notes.
+# All zeros is a valid result.
+#
+# A code must be DISTINCTIVE, not just typical of its school: if ordinary supportive
+# advice would also score 1, the element is excluded or moved to the comparison group.
+# The same number of codes per school does not make the schools equally easy to score,
+# so compare therapists with LLMs within a school, not one school with another.
+#
+# Changes in version 2 (2026-12-12, before any labelling):
+#   - added the comparison group C1-C3 from the cognitive-behavioral half of the CPPS
+#   - A1: dropped life tasks (nearly every question is about work, relationships or love)
+#   - A3: dropped mistaken beliefs (cannot be told apart from C2)
+#   - A4: dropped encouragement (generic support) and task setting (= C1)
+#   - F1: the answer itself must invite exploring the feeling
+#   - F4: dropped the therapist relationship (not observable in one reply)
+#   - L2: must mention meaning or purpose explicitly
+#   F2, F3, A2, L1, L3 and L4 are unchanged.
+#
+# To check by hand before labelling (the pages block automated access):
+#   - StatPearls: which of "Phase 2", "Phase 3" and "(9) Brainstorming" describe mistaken beliefs
+#   - CPPS manual: wording of items 3, 7, 10, 11, 12, 13 and 20
 
-version: 1
+version: 2
 accessed: 2026-12-02
 
 sources:
@@ -22,7 +43,8 @@ sources:
     doi: https://doi.org/10.1037/0033-3204.42.3.340
     manual: https://supp.apa.org/psycarticles/supplemental/0033-3204.42.3.340/pst_hilsenroth0110_web_supplement.pdf
     note: >
-      Validated instrument. Uses the Psychodynamic-Interpersonal (PI) items.
+      Validated instrument with two subscales: Psychodynamic-Interpersonal (PI), used for the Freud codes,
+      and Cognitive-Behavioral (CB), used for the comparison codes.
       Original scale is 0-6 per therapy session; here simplified to 0/1 per written answer.
       PI covers the psychodynamic tradition broadly (Freud and later psychodynamic/interpersonal authors).
 
@@ -61,8 +83,9 @@ schools:
       F1:
         label: Exploring and expressing feelings
         definition: >
-          Invites the person to explore or put into words distressing feelings
-          (e.g. anger, envy, sadness), not just reassures that the feeling is normal.
+          The answer itself invites the person to explore or put into words a distressing feeling
+          (e.g. anger, envy, sadness). Reassuring that the feeling is normal, or only telling them
+          to talk to someone else about it, does not count.
         refs: [CPPS item 1, CPPS item 8]
       F2:
         label: Past and inner life
@@ -79,23 +102,26 @@ schools:
       F4:
         label: Hidden meaning and avoidance
         definition: >
-          Offers a new understanding in terms of hidden motives or wishes, notices avoidance
-          of a topic, or treats the relationship with the therapist as something to explore.
-        refs: [CPPS item 13, CPPS item 10, CPPS item 7]
+          Offers a new understanding in terms of a motive or wish the person does not seem aware of,
+          or notices that they are avoiding a topic or feeling.
+        refs: [CPPS item 13, CPPS item 10]
     excluded:
       - ref: CPPS item 16 (patient initiates significant topics)
         reason: Cannot be observed in a single written reply; the asker always sets the topic.
+      - ref: CPPS item 7 (relationship between therapist and patient)
+        reason: Cannot be observed in a single written reply; there is no ongoing relationship.
 
   adler:
     name: Individual psychology (Adler)
     source: statpearls_adler
     codes:
       A1:
-        label: Social interest and life tasks
+        label: Social interest
         definition: >
-          Stresses belonging, connection or contributing to others, or frames the problem
-          in terms of work, social relationships or love/intimacy.
-        refs: ["Social Interest", "Adler's Theory of Life Tasks"]
+          Suggests contributing to or helping others, or explains the problem as a lack of belonging
+          or connection. Advice to see friends or find support does not count, and neither does
+          a problem that is simply about work or a relationship.
+        refs: ["Social Interest"]
       A2:
         label: Inferiority and compensation
         definition: >
@@ -103,22 +129,28 @@ schools:
           or overcompensating for a perceived weakness.
         refs: ["Feelings of Inferiority", "Striving for Superiority"]
       A3:
-        label: Purpose, private logic and lifestyle
+        label: Purpose and lifestyle
         definition: >
-          Suggests the behaviour serves a goal, points to the person's private reasoning or
-          mistaken beliefs, or asks about family position, birth order or earliest memories
-          to understand their life plan.
+          Says what the behaviour or symptom does for the person (the goal it serves), or asks about
+          family position, birth order or earliest memories to understand their life plan.
         refs: ["Goal-directed and Purposeful Behavior", "Lifestyle", "Family Constellation and Birth Order",
-               "Phase 2 of Adlerian Therapy", "Phase 3 of Adlerian Therapy", "(6) Style-of-Life Analysis", "(9) Brainstorming"]
+               "(6) Style-of-Life Analysis"]
       A4:
-        label: Encouragement and Adlerian techniques
+        label: Adlerian techniques
         definition: >
-          Encourages by valuing the person and their strengths and efforts, or uses an Adlerian
-          technique: asking how life would differ without the problem, acting "as if",
-          catching oneself, or setting concrete tasks (incl. helping others).
-        refs: ["Goals of Adlerian Therapy", "(1) Offering Encouragement", "(2) Asking \"The Question\"",
-               "(3) Acting \"As If\"", "(5) Catching Oneself", "(8) Task Setting"]
+          Uses a named Adlerian technique: asking how life would differ without the problem,
+          acting "as if" one already were the person one wants to be, or catching oneself
+          about to repeat an old habit.
+        refs: ["(2) Asking \"The Question\"", "(3) Acting \"As If\"", "(5) Catching Oneself"]
     excluded:
+      - ref: "(1) Offering Encouragement; Goals of Adlerian Therapy"
+        reason: Central to Adler but not distinctive; almost any supportive reply encourages.
+      - ref: "(8) Task Setting"
+        reason: Same as CPPS item 9 (suggesting tasks), which is a cognitive-behavioral item; scored as C1.
+      - ref: "Adler's Theory of Life Tasks"
+        reason: Nearly every question is about work, relationships or love, so it would score almost every answer.
+      - ref: "Private logic and mistaken beliefs (Phase 2, Phase 3, (9) Brainstorming)"
+        reason: Cannot be told apart from CPPS item 6 (illogical beliefs) in a written reply; scored as C2.
       - ref: "(4) Using Pushbutton Technique"
         reason: Overlaps with generic thoughts-affect-feelings advice; hard to tell apart from CBT in a written reply.
       - ref: "Masculine Protest; Adler and Parenting Style"
@@ -139,8 +171,9 @@ schools:
       L2:
         label: Creative and experiential sources
         definition: >
-          Points to meaning through work, deeds, what one cares about or who one becomes,
-          or through love, relationships, beauty, nature or humor.
+          Explicitly says that meaning or purpose can come from work, deeds, what one cares about or
+          who one becomes, or from love, relationships, beauty, nature or humor.
+          Recommending these only to feel better does not count.
         refs: ["Editorial: creative and experiential sources", "IMCP Table 1, sessions 5 and 6"]
       L3:
         label: Attitude towards suffering
@@ -159,16 +192,55 @@ schools:
       - ref: "Frankl's paradoxical intention and dereflection"
         reason: Not part of these MCP sources. Add only with a separate citable source.
 
-# Generic advice that is NOT a marker of any of the three schools on its own.
+  # Comparison group, not one of the three schools. It shows what an answer does when it uses none of them.
+  cbt:
+    name: Cognitive-behavioral (comparison)
+    source: cpps
+    role: comparison
+    codes:
+      C1:
+        label: Tasks and coping techniques
+        definition: >
+          Suggests a specific activity or exercise to do, or teaches a technique for coping with symptoms
+          (e.g. breathing, a sleep routine, journaling, a daily walk).
+        refs: [CPPS item 9, CPPS item 17, CPPS item 18]
+      C2:
+        label: Questioning beliefs
+        definition: >
+          Asks the person to test or question a negative or illogical belief, or says that
+          a specific belief of theirs is mistaken.
+        refs: [CPPS item 6]
+      C3:
+        label: Facts about symptoms or treatment
+        definition: >
+          Gives a specific fact or explanation about symptoms, a disorder or its treatment
+          (e.g. what causes it, how it is diagnosed, how medication works).
+          "This is common" or "this is normal" alone does not count.
+        refs: [CPPS item 15]
+    excluded:
+      - ref: CPPS item 2 (explicit advice)
+        reason: Nearly every forum reply gives advice, so it would score almost every answer.
+      - ref: CPPS items 3 and 20 (therapist leads the topics; teacher-like manner)
+        reason: About how a session is run; not observable in a single written reply.
+      - ref: CPPS items 11 and 12 (rationale for the technique; future life situations)
+        reason: Left out to keep the group small; not distinctive in a short written reply.
+
+# Generic support that does not score ANY code on its own.
 not_school_markers:
   - Validating or empathising with feelings in general
-  - Challenging one specific negative thought
-  - Practical tips (breathing, sleep routine, exercise, journaling)
+  - Praise or encouragement ("you are strong", "reaching out took courage")
+  - Telling the person to talk to friends or family, or to find support
   - Recommending a therapist, doctor or crisis line
 
 disambiguation:
   - "A3 vs L1: 'what is this behaviour for?' = A3; 'what meaning can you find in life/this situation?' = L1."
+  - "A3 vs F4: what the behaviour does for the person (comfort, control, attention) = A3; a motive or wish they are not aware of, or something they avoid = F4. If one sentence fits both, score only A3."
   - "F2 vs A3: childhood used to explain current feelings = F2; asking about family position or earliest memories to understand the person's life plan = A3. Both can be 1."
   - "F1 vs generic validation: score F1 only if the answer invites exploring or expressing the feeling."
-  - "A4 vs L2: an assigned task to practise behaviour = A4; meaning found through work or deeds = L2."
-  - "A4 vs generic support: 'you can do it' alone is not enough; A4 needs valuing specific strengths or efforts, or one of the named techniques."
+  - "F1 vs C1: writing or reflecting in order to express a named feeling = F1; journaling as a general tip = C1."
+  - "A1 vs generic support: 'spend time with friends' = no code; 'you feel bad because you are not really connected to them' or 'help someone else' = A1."
+  - "A1 vs L2: relationships as belonging or contribution = A1; relationships as a source of meaning = L2."
+  - "A2 vs C2: naming the feeling of not being good enough = A2; arguing that the belief is wrong = C2. Both can be 1."
+  - "A4 vs C2: stopping oneself before repeating an old habit = A4; catching or testing a negative thought = C2."
+  - "C1 vs L2: an activity suggested to feel better = C1; meaning found through work or deeds = L2."
+  - "L3 vs generic acceptance: 'it takes time to accept this' = no code; choosing how to face what cannot be changed = L3."

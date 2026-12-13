@@ -94,7 +94,7 @@ The records key is `labels`, an object that maps `answerId` to a label. The file
 {
   "metadata": { "...": "..." },
   "labels": {
-    "therapist-26-1a7b9f03": { "codes": { "F1": 1, "F2": 0, "...": 0, "L4": 0 }, "notes": "", "labeledAt": "..." }
+    "therapist-26-1a7b9f03": { "codes": { "F1": 1, "F2": 0, "...": 0, "C3": 0 }, "notes": "", "labeledAt": "..." }
   },
   "order": ["llm-45-…", "therapist-26-1a7b9f03", "..."]
 }
@@ -119,7 +119,7 @@ The records key is `labels`, an object that maps `answerId` to a label. The file
 
 | Field | Meaning |
 |---|---|
-| `codes` | one `0`/`1` per rubric code (F1–F4, A1–A4, L1–L4) |
+| `codes` | one `0`/`1` per rubric code (F1–F4, A1–A4, L1–L4, C1–C3) |
 | `notes` | free text, may be empty |
 | `labeledAt` | UTC ISO time of the last save |
 | `rationale` | judge only (planned) |
