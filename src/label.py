@@ -14,7 +14,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # streamlit does not add src/ to the path
 from utils.data import THERAPIST_ANSWERS_FILE, HUMAN_LABELS_FILE, LLM_ANSWERS_FILE, load_config, load_rubric
-from utils.labels import load_answers_to_label, open_labels
+from utils.labels import load_answers_to_label, open_labels, text_to_label
 from utils.schema import Label, TherapistAnswer
 from utils.storage import now, write_labels
 
@@ -92,7 +92,7 @@ def main():
     st.markdown(plain(q.questionText) if q.questionText else "_(no description, title only)_")
     with st.container(border=True):
         st.markdown("**Answer**")
-        st.markdown(plain(item.answerText))
+        st.markdown(plain(text_to_label(item.answerText)))
 
     codes = saved.codes if saved else {}
     with st.form(f"form-{aid}"):

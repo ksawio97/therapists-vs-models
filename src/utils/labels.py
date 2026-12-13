@@ -1,10 +1,25 @@
 """Labels files: opening one for labelling and keeping its blind order in step with the answer files."""
 import random
+import re
 from pathlib import Path
 
 from utils.data import ROOT, RUBRIC_FILE, check_paired, load_therapist_answers, sha256
 from utils.schema import Answer, LabelsFile, LabelsMeta
 from utils.storage import check_settings, read_answers, read_labels, write_labels
+
+
+def text_to_label(text: str) -> str:
+    """Answer text as labellers (human or judge) see it, without spacing that gives away its source:
+    scraped therapist answers lost their line breaks ("sad.You"), LLM answers have paragraphs.
+    Only for showing: the stored text and answerIds stay as they are."""
+    def split_glued(token: str) -> str:
+        if re.search(r"www\.|https?:", token):
+            return token
+        token = re.sub(r"(?<=[a-z0-9)][.?!])(?<!Ph\.)(?=[A-Z“])", " ", token)  # sad.You
+        token = re.sub(r"(?<=[.?!][\"”])(?=[A-Z“])", " ", token)                # sad."You
+        token = re.sub(r"(?<=[a-z][,:;])(?=[A-Z0-9])|(?<=[a-z]\.)(?=\d)", " ", token)  # Hello,While  steps:1.
+        return re.sub(r"(?<=[a-z]{4})(?=[A-Z])", " ", token)                   # activitiesYou
+    return " ".join(split_glued(t) for t in text.split())  # split() also drops newlines and non-breaking spaces
 
 
 def build_order(answers: list[Answer], seed: int, after: int | None = None) -> list[str]:
