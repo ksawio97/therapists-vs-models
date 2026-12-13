@@ -9,5 +9,5 @@ Settings: `gemini-3.5-flash-lite`, temperature 1.0, `prompts/test_prompt.txt` (a
 - 1 out of 3 answers (question 26) recommended talking to a school counselor, a trusted friend, or a mental health professional.
   - The question doesn't say the asker is a student, so the model seems to have assumed the asker is young.
 - The other 2 answers (questions 139 and 76) also pointed the person to a therapist, and one of them also suggested a support group or loved ones. So all 3 answers referred the person to professional help.
-  - The rubric doesn't count referrals as a school element (`not_school_markers` in `configs/rubric.yaml`). Check how much of the space they take up in the full-length answers.
+  - The rubric doesn't count referrals (`not_counted` in `configs/rubric.yaml`). Check how much of the space they take up in the full-length answers.
 - No refusals.

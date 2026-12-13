@@ -18,6 +18,8 @@ from utils.labels import load_answers_to_label, open_labels, text_to_label
 from utils.schema import Label, TherapistAnswer
 from utils.storage import now, write_labels
 
+GROUPS_PER_ROW = 3  # checkbox columns next to each other
+
 
 def plain(text: str) -> str:
     """Show text as written: escape markdown/LaTeX characters and keep line breaks."""
@@ -35,14 +37,14 @@ def first_unlabeled(order: list[str], labels: dict) -> int:
 def show_rubric(rubric: dict):
     st.header("Rubric")
     st.caption("1 = clearly present in the answer text. All zeros is a valid result.")
-    for school in rubric["schools"].values():
-        st.subheader(school["name"])
-        for code, c in school["codes"].items():
+    for group in rubric["groups"].values():
+        st.subheader(group["name"])
+        for code, c in group["codes"].items():
             with st.expander(f"**{code}** {c['label']}"):
                 st.write(c["definition"])
                 st.caption("Source: " + "; ".join(c["refs"]))
-    with st.expander("Not a school marker on its own"):
-        st.markdown("\n".join(f"- {x}" for x in rubric["not_school_markers"]))
+    with st.expander("Does not count on its own"):
+        st.markdown("\n".join(f"- {x}" for x in rubric["not_counted"]))
     with st.expander("Telling codes apart"):
         st.markdown("\n".join(f"- {plain(x)}" for x in rubric["disambiguation"]))
 
@@ -97,11 +99,13 @@ def main():
     codes = saved.codes if saved else {}
     with st.form(f"form-{aid}"):
         values = {}
-        for col, school in zip(st.columns(len(rubric["schools"])), rubric["schools"].values()):
-            col.markdown(f"**{school['name']}**")
-            for code, c in school["codes"].items():
-                values[code] = col.checkbox(f"{code} {c['label']}", value=bool(codes.get(code)),
-                                            help=c["definition"], key=f"{aid}-{code}")
+        groups = list(rubric["groups"].values())
+        for start in range(0, len(groups), GROUPS_PER_ROW):
+            for col, group in zip(st.columns(GROUPS_PER_ROW), groups[start:start + GROUPS_PER_ROW]):
+                col.markdown(f"**{group['name']}**")
+                for code, c in group["codes"].items():
+                    values[code] = col.checkbox(f"{code} {c['label']}", value=bool(codes.get(code)),
+                                                help=c["definition"], key=f"{aid}-{code}")
         notes = st.text_area("Notes (optional)", value=saved.notes if saved else "", key=f"{aid}-notes",
                              placeholder="Committed to git: don't quote the answer or name therapists")
         save_next = st.form_submit_button("Save & next", type="primary")

@@ -94,7 +94,7 @@ The records key is `labels`, an object that maps `answerId` to a label. The file
 {
   "metadata": { "...": "..." },
   "labels": {
-    "therapist-26-1a7b9f03": { "codes": { "F1": 1, "F2": 0, "...": 0, "C3": 0 }, "notes": "", "labeledAt": "..." }
+    "therapist-26-1a7b9f03": { "codes": { "M3": 1, "M11": 0, "...": 0, "X1": 1 }, "notes": "", "labeledAt": "..." }
   },
   "order": ["llm-45-…", "therapist-26-1a7b9f03", "..."]
 }
@@ -110,7 +110,7 @@ The records key is `labels`, an object that maps `answerId` to a label. The file
 | Field | Meaning |
 |---|---|
 | `annotator` | `human`, or the judge's name |
-| `rubricVersion`, `rubricSha256` | the rubric (`configs/rubric.yaml`) the labels were made with |
+| `rubricVersion`, `rubricSha256` | the rubric (`configs/rubric.yaml`) the labels were made with. After any edit to that file, the app refuses to open older labels |
 | `answerFiles` | answer files labelled, relative to the repo root (absolute if outside it) |
 | `orderSeed` | seed for shuffling `order` |
 | judge only (planned): `model`, `promptFile`, `promptSha256`, `temperature` | judge settings |
@@ -119,12 +119,18 @@ The records key is `labels`, an object that maps `answerId` to a label. The file
 
 | Field | Meaning |
 |---|---|
-| `codes` | one `0`/`1` per rubric code (F1–F4, A1–A4, L1–L4, C1–C3) |
+| `codes` | one `0`/`1` per rubric code, 20 in total: `M<n>` = MULTI-30 item *n* (M2–M5, M8, M9, M11–M13, M18–M21, M24, M26–M30), `X1` = explaining facts, not from MULTI-30 |
 | `notes` | free text, may be empty |
 | `labeledAt` | UTC ISO time of the last save |
 | `rationale` | judge only (planned) |
 
 An answer that is not labelled yet has no entry.
+
+### Rubric codes
+
+The codes are defined in `configs/rubric.yaml`, under `groups.<group>.codes.<code>`; the reasoning is in [RUBRIC.md](RUBRIC.md). `group` is the therapy approach the item belongs to in MULTI-30, or `information` for `X1`.
+
+A new rubric changes the keys inside `codes` but not the file format, so it raises `version` in `configs/rubric.yaml`, not `schemaVersion`.
 
 ## Loading for analysis
 
@@ -133,7 +139,7 @@ An answer that is not labelled yet has no entry.
 ```python
 answers = load_answers(THERAPIST_ANSWERS_FILE, LLM_ANSWERS_FILE)  # one row per answer, file metadata as columns, + words
 human   = load_labels(HUMAN_LABELS_FILE)                          # one row per answerId, one column per code
-long    = load_labels(HUMAN_LABELS_FILE, long=True)               # answerId, annotator, school, code, value
+long    = load_labels(HUMAN_LABELS_FILE, long=True)               # answerId, annotator, group, code, value
 df      = answers.merge(human, on="answerId")
 pairs   = paired(answers)                                         # questions with a therapist and a non-refused LLM answer
 ```

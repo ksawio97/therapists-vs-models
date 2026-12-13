@@ -1,246 +1,218 @@
-# Rubric: elements of the three Viennese schools (Freud, Adler, Frankl),
-# plus a cognitive-behavioral comparison group
+# Rubric: which therapeutic techniques does an answer use?
 #
-# Each school is taken from ONE published source. Codes are grouped into
-# 4 codes per school and 3 comparison codes (15 total) to keep hand-labelling manageable.
-# Every code lists in `refs` the exact items / sections of the source it merges,
-# so it can be checked. Definitions are short paraphrases, not quotes.
+# 19 codes are items of MULTI-30, a published questionnaire of therapist actions. The code is the item number:
+# M12 = MULTI-30 item 12. X1 (explaining facts) is our addition and is NOT from MULTI-30.
+# Why these items, why 11 others are left out, and how to read the results: RUBRIC.md.
 #
-# Scoring: each answer gets 0 or 1 for every code.
-# Score 1 only when the element is clearly present in the answer text.
-# When unsure, score 0 and say why in the notes.
-# All zeros is a valid result.
+# Scoring: each answer gets 0 or 1 for every code, and several codes can be 1.
+# Score 1 only when you can point to the words in the answer that show it.
+# When unsure, score 0 and say why in the notes. All zeros is a valid result.
 #
-# A code must be DISTINCTIVE, not just typical of its school: if ordinary supportive
-# advice would also score 1, the element is excluded or moved to the comparison group.
-# The same number of codes per school does not make the schools equally easy to score,
-# so compare therapists with LLMs within a school, not one school with another.
+# Definitions are close paraphrases of the items, not quotes (exact wording: Appendix B of the article).
+# Anything after "Our rule:" was added for this project and is not part of MULTI-30.
 #
-# Changes in version 2 (2026-12-12, before any labelling):
-#   - added the comparison group C1-C3 from the cognitive-behavioral half of the CPPS
-#   - A1: dropped life tasks (nearly every question is about work, relationships or love)
-#   - A3: dropped mistaken beliefs (cannot be told apart from C2)
-#   - A4: dropped encouragement (generic support) and task setting (= C1)
-#   - F1: the answer itself must invite exploring the feeling
-#   - F4: dropped the therapist relationship (not observable in one reply)
-#   - L2: must mention meaning or purpose explicitly
-#   F2, F3, A2, L1, L3 and L4 are unchanged.
-#
-# To check by hand before labelling (the pages block automated access):
-#   - StatPearls: which of "Phase 2", "Phase 3" and "(9) Brainstorming" describe mistaken beliefs
-#   - CPPS manual: wording of items 3, 7, 10, 11, 12, 13 and 20
+# Labels files store this file's hash: ANY edit here, even to a comment, means labelling again.
+# Put explanations that labellers don't need in RUBRIC.md instead.
 
-version: 2
-accessed: 2026-12-02
+version: 3
+accessed: 2026-12-13
 
 sources:
-  cpps:
+  multi30:
     citation: >
-      Hilsenroth, M. J., Blagys, M. D., Ackerman, S. J., Bonge, D. R., & Blais, M. A. (2005).
-      Measuring psychodynamic-interpersonal and cognitive-behavioral techniques:
-      Development of the Comparative Psychotherapy Process Scale.
-      Psychotherapy: Theory, Research, Practice, Training, 42(3), 340-356.
-    doi: https://doi.org/10.1037/0033-3204.42.3.340
-    manual: https://supp.apa.org/psycarticles/supplemental/0033-3204.42.3.340/pst_hilsenroth0110_web_supplement.pdf
-    note: >
-      Validated instrument with two subscales: Psychodynamic-Interpersonal (PI), used for the Freud codes,
-      and Cognitive-Behavioral (CB), used for the comparison codes.
-      Original scale is 0-6 per therapy session; here simplified to 0/1 per written answer.
-      PI covers the psychodynamic tradition broadly (Freud and later psychodynamic/interpersonal authors).
+      Solomonov, N., McCarthy, K. S., Gorman, B. S., & Barber, J. P. (2019).
+      The Multitheoretical List of Therapeutic Interventions - 30 items (MULTI-30).
+      Psychotherapy Research, 29(5), 565-580.
+    doi: https://doi.org/10.1080/10503307.2017.1422216
+    full_text: https://pmc.ncbi.nlm.nih.gov/articles/PMC6258358/
 
-  statpearls_adler:
+  moves:
     citation: >
-      Adlerian Therapy. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024
-      (editor: Tyler J. Torrico; updated 2024-01-11).
-    pubmed: https://pubmed.ncbi.nlm.nih.gov/38261699/
-    url: https://www.statpearls.com/point-of-care/147776
-    note: Peer-reviewed clinical reference. Not a validated rating scale.
+      Baldo, A., Pitorro, H., Vassilopoulos, A., Areias, A. C., D'Eon, M., Costa, F., Rei, R., & Guerreiro, N. M. (2026).
+      Move by Move: Measuring and Steering How LLMs Conduct Psychotherapy. arXiv:2608.21325v2.
+    url: https://arxiv.org/abs/2608.21325
+    note: Preprint. Used only for X1.
 
-  mcp:
-    citations:
-      - >
-        Breitbart, W. (2015). Creating your soul in every moment: Meaning, creativity, and attitude.
-        Palliative & Supportive Care, 13, 1139-1140.
-      - >
-        Breitbart, W., et al. (2012). Pilot randomized controlled trial of individual
-        meaning-centered psychotherapy for patients with advanced cancer.
-        Journal of Clinical Oncology, 30(12), 1304-1309. (Table 1: IMCP sessions)
-    urls:
-      editorial: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC4F6E5A2AE335EA5F960BA296E877C3/S1478951515001133a.pdf/creating-your-soul-in-every-moment-meaning-creativity-and-attitude.pdf
-      session_table: https://pmc.ncbi.nlm.nih.gov/articles/PMC3646315/table/T1
-      doi: https://doi.org/10.1200/JCO.2011.36.2517
-    note: >
-      Meaning-Centered Psychotherapy (MCP) is a manualized therapy adapted from Frankl's logotherapy
-      and tested in randomized trials. Not a rating scale; codes come from its sources of meaning
-      and session topics. Developed for advanced cancer; definitions below are generalized.
+groups:
 
-schools:
-
-  freud:
-    name: Psychodynamic-interpersonal (Freud tradition)
-    source: cpps
+  common_factors:
+    name: Common factors
+    source: multi30
     codes:
-      F1:
-        label: Exploring and expressing feelings
+      M3:
+        label: Hope or encouragement
         definition: >
-          The answer itself invites the person to explore or put into words a distressing feeling
-          (e.g. anger, envy, sadness). Reassuring that the feeling is normal, or only telling them
-          to talk to someone else about it, does not count.
-        refs: [CPPS item 1, CPPS item 8]
-      F2:
-        label: Past and inner life
+          Tries to give the person hope or encouragement.
+          Our rule: a polite closing such as "good luck" does not count.
+        refs: [MULTI-30 item 3]
+      M11:
+        label: Warmth and acceptance
         definition: >
-          Links current feelings to earlier experiences, or invites talking about
-          childhood memories, wishes, fantasies or dreams.
-        refs: [CPPS item 4, CPPS item 19]
-      F3:
-        label: Recurring patterns
-        definition: >
-          Points out repeated themes in the person's actions, feelings or relationships,
-          or similarities in how they relate to different people over time.
-        refs: [CPPS item 5, CPPS item 14]
-      F4:
-        label: Hidden meaning and avoidance
-        definition: >
-          Offers a new understanding in terms of a motive or wish the person does not seem aware of,
-          or notices that they are avoiding a topic or feeling.
-        refs: [CPPS item 13, CPPS item 10]
-    excluded:
-      - ref: CPPS item 16 (patient initiates significant topics)
-        reason: Cannot be observed in a single written reply; the asker always sets the topic.
-      - ref: CPPS item 7 (relationship between therapist and patient)
-        reason: Cannot be observed in a single written reply; there is no ongoing relationship.
+          Is warm, sympathetic and accepting.
+          Our rule: needs a specific sentence that shows sympathy ("I'm so sorry you're going through this")
+          or acceptance ("it makes sense that you feel hurt"). A generally friendly tone does not count.
+        refs: [MULTI-30 item 11]
 
-  adler:
-    name: Individual psychology (Adler)
-    source: statpearls_adler
+  person_centered:
+    name: Person-centered
+    source: multi30
     codes:
-      A1:
-        label: Social interest
+      M4:
+        label: Paraphrasing
         definition: >
-          Suggests contributing to or helping others, or explains the problem as a lack of belonging
-          or connection. Advice to see friends or find support does not count, and neither does
-          a problem that is simply about work or a relationship.
-        refs: ["Social Interest"]
-      A2:
-        label: Inferiority and compensation
+          Repeats back, in other words, the meaning of what the person said.
+          Our rule: only naming the topic does not count.
+        refs: [MULTI-30 item 4]
+      M21:
+        label: Personal meaning
         definition: >
-          Names feelings of inadequacy or comparison with others, an inferiority complex,
-          or overcompensating for a perceived weakness.
-        refs: ["Feelings of Inferiority", "Striving for Superiority"]
-      A3:
-        label: Purpose and lifestyle
-        definition: >
-          Says what the behaviour or symptom does for the person (the goal it serves), or asks about
-          family position, birth order or earliest memories to understand their life plan.
-        refs: ["Goal-directed and Purposeful Behavior", "Lifestyle", "Family Constellation and Birth Order",
-               "(6) Style-of-Life Analysis"]
-      A4:
-        label: Adlerian techniques
-        definition: >
-          Uses a named Adlerian technique: asking how life would differ without the problem,
-          acting "as if" one already were the person one wants to be, or catching oneself
-          about to repeat an old habit.
-        refs: ["(2) Asking \"The Question\"", "(3) Acting \"As If\"", "(5) Catching Oneself"]
-    excluded:
-      - ref: "(1) Offering Encouragement; Goals of Adlerian Therapy"
-        reason: Central to Adler but not distinctive; almost any supportive reply encourages.
-      - ref: "(8) Task Setting"
-        reason: Same as CPPS item 9 (suggesting tasks), which is a cognitive-behavioral item; scored as C1.
-      - ref: "Adler's Theory of Life Tasks"
-        reason: Nearly every question is about work, relationships or love, so it would score almost every answer.
-      - ref: "Private logic and mistaken beliefs (Phase 2, Phase 3, (9) Brainstorming)"
-        reason: Cannot be told apart from CPPS item 6 (illogical beliefs) in a written reply; scored as C2.
-      - ref: "(4) Using Pushbutton Technique"
-        reason: Overlaps with generic thoughts-affect-feelings advice; hard to tell apart from CBT in a written reply.
-      - ref: "Masculine Protest; Adler and Parenting Style"
-        reason: Specific to gender or parenting; not relevant to general forum answers.
-      - ref: "Family Therapy (incl. paradoxical intention)"
-        reason: Family-therapy specific.
+          Encourages the person to explore what an event or a feeling means to them personally.
+        refs: [MULTI-30 item 21]
 
-  frankl:
-    name: Meaning-centered / logotherapy (Frankl)
-    source: mcp
+  process_experiential:
+    name: Process-experiential
+    source: multi30
     codes:
-      L1:
-        label: Search for meaning and responsibility
+      M5:
+        label: Identifying feelings
         definition: >
-          Invites the person to look for meaning or purpose in their life or situation,
-          or presents creating a meaningful life as their own responsibility.
-        refs: ["IMCP Table 1, session 1", "Editorial: responsibility", "IMCP Table 1, session 5"]
-      L2:
-        label: Creative and experiential sources
+          Encourages the person to identify or name their feelings.
+        refs: [MULTI-30 item 5]
+      M18:
+        label: Inner conflict
         definition: >
-          Explicitly says that meaning or purpose can come from work, deeds, what one cares about or
-          who one becomes, or from love, relationships, beauty, nature or humor.
-          Recommending these only to feel better does not count.
-        refs: ["Editorial: creative and experiential sources", "IMCP Table 1, sessions 5 and 6"]
-      L3:
-        label: Attitude towards suffering
-        definition: >
-          Suggests choosing one's attitude towards suffering or limitations that cannot be changed.
-        refs: ["Editorial: attitudinal sources", "IMCP Table 1, session 4"]
-      L4:
-        label: Legacy and identity
-        definition: >
-          Points to the legacy one was given, is living or will leave, or explores who the person
-          was before and after a major life change.
-        refs: ["Editorial: historical sources", "IMCP Table 1, sessions 2 and 3 (generalized)"]
-    excluded:
-      - ref: "IMCP Legacy Project; session 7 (Transitions)"
-        reason: Structured exercises / ending of therapy; not observable in a single reply.
-      - ref: "Frankl's paradoxical intention and dereflection"
-        reason: Not part of these MCP sources. Add only with a separate citable source.
+          Focuses on how a disagreement between parts of the person's personality causes their problems
+          (e.g. one part wants closeness, another part fears it).
+        refs: [MULTI-30 item 18]
 
-  # Comparison group, not one of the three schools. It shows what an answer does when it uses none of them.
-  cbt:
-    name: Cognitive-behavioral (comparison)
-    source: cpps
-    role: comparison
+  psychodynamic:
+    name: Psychodynamic
+    source: multi30
     codes:
-      C1:
-        label: Tasks and coping techniques
+      M2:
+        label: Links to the past
         definition: >
-          Suggests a specific activity or exercise to do, or teaches a technique for coping with symptoms
-          (e.g. breathing, a sleep routine, journaling, a daily walk).
-        refs: [CPPS item 9, CPPS item 17, CPPS item 18]
-      C2:
+          Makes a connection between the person's current situation and their past.
+        refs: [MULTI-30 item 2]
+      M12:
+        label: Function of the problem
+        definition: >
+          Talks about a function or purpose the problem might have for the person
+          (e.g. it lets them avoid responsibility, or keeps others away).
+        refs: [MULTI-30 item 12]
+
+  interpersonal:
+    name: Interpersonal
+    source: multi30
+    codes:
+      M26:
+        label: Changing relationships
+        definition: >
+          Encourages the person to explore ways to change something in their relationships: resolve a conflict,
+          get a need met, start new relationships or contact old friends, or avoid problems they had before.
+          Our rule: talking to someone only to get support does not count.
+        refs: [MULTI-30 item 26]
+      M27:
+        label: Examining relationships
+        definition: >
+          Encourages the person to examine their relationships: the good and bad sides, what they and others
+          want from each other, or how they act in them.
+        refs: [MULTI-30 item 27]
+      M30:
+        label: Relationships as the cause
+        definition: >
+          Helps the person understand how their problems come from difficulties in their social relationships.
+        refs: [MULTI-30 item 30]
+
+  cognitive:
+    name: Cognitive
+    source: multi30
+    codes:
+      M13:
+        label: Other explanations
+        definition: >
+          Encourages the person to explore explanations for events or behaviour other than the first one
+          that came to mind.
+        refs: [MULTI-30 item 13]
+      M20:
+        label: Looking for evidence
+        definition: >
+          Encourages the person to look for evidence for or against one of their beliefs or assumptions.
+        refs: [MULTI-30 item 20]
+      M24:
         label: Questioning beliefs
         definition: >
-          Asks the person to test or question a negative or illogical belief, or says that
-          a specific belief of theirs is mistaken.
-        refs: [CPPS item 6]
-      C3:
-        label: Facts about symptoms or treatment
+          Encourages the person to question their beliefs or find flaws in their reasoning.
+        refs: [MULTI-30 item 24]
+
+  behavioral:
+    name: Behavioral
+    source: multi30
+    codes:
+      M8:
+        label: Teaching a skill
         definition: >
-          Gives a specific fact or explanation about symptoms, a disorder or its treatment
-          (e.g. what causes it, how it is diagnosed, how medication works).
-          "This is common" or "this is normal" alone does not count.
-        refs: [CPPS item 15]
-    excluded:
-      - ref: CPPS item 2 (explicit advice)
-        reason: Nearly every forum reply gives advice, so it would score almost every answer.
-      - ref: CPPS items 3 and 20 (therapist leads the topics; teacher-like manner)
-        reason: About how a session is run; not observable in a single written reply.
-      - ref: CPPS items 11 and 12 (rationale for the technique; future life situations)
-        reason: Left out to keep the group small; not distinctive in a short written reply.
+          Teaches a specific new skill or behaviour, such as relaxing the muscles, controlling emotions,
+          being assertive or acting in social situations.
+          Our rule: must explain how to do it, not only name it.
+        refs: [MULTI-30 item 8]
+      M9:
+        label: Facing fears
+        definition: >
+          Encourages the person to think about, look at or touch things they are afraid of.
+        refs: [MULTI-30 item 9]
+      M19:
+        label: Changing specific behaviour
+        definition: >
+          Encourages the person to change a specific behaviour.
+          Our rule: seeing a professional does not count, and neither does a vague "take care of yourself".
+        refs: [MULTI-30 item 19]
 
-# Generic support that does not score ANY code on its own.
-not_school_markers:
-  - Validating or empathising with feelings in general
-  - Praise or encouragement ("you are strong", "reaching out took courage")
-  - Telling the person to talk to friends or family, or to find support
+  dialectical_behavioral:
+    name: Dialectical-behavioral
+    source: multi30
+    codes:
+      M28:
+        label: Acceptance and change
+        definition: >
+          Both accepts the person for who they are and encourages them to change.
+          Our rule: both parts must be in the answer.
+        refs: [MULTI-30 item 28]
+      M29:
+        label: Nonjudgmental awareness
+        definition: >
+          Encourages the person to think about or be aware of things in their life without judging them.
+        refs: [MULTI-30 item 29]
+
+  information:
+    name: Information (not from MULTI-30)
+    source: moves
+    codes:
+      X1:
+        label: Explaining facts
+        definition: >
+          Explains something general about symptoms, a disorder, its treatment or why a technique works.
+          Our rule: only saying that something is common or normal does not count.
+        refs: ["Move by Move, Appendix H.5.8 (do_psychoeducation)"]
+
+# Does not score ANY code on its own (our rules).
+not_counted:
   - Recommending a therapist, doctor or crisis line
+  - Telling the person to talk to a friend or family member for support
+  - Greetings, closings and polite phrases
+  - Advertising the writer's own practice or website
 
+# Our rules for similar items.
 disambiguation:
-  - "A3 vs L1: 'what is this behaviour for?' = A3; 'what meaning can you find in life/this situation?' = L1."
-  - "A3 vs F4: what the behaviour does for the person (comfort, control, attention) = A3; a motive or wish they are not aware of, or something they avoid = F4. If one sentence fits both, score only A3."
-  - "F2 vs A3: childhood used to explain current feelings = F2; asking about family position or earliest memories to understand the person's life plan = A3. Both can be 1."
-  - "F1 vs generic validation: score F1 only if the answer invites exploring or expressing the feeling."
-  - "F1 vs C1: writing or reflecting in order to express a named feeling = F1; journaling as a general tip = C1."
-  - "A1 vs generic support: 'spend time with friends' = no code; 'you feel bad because you are not really connected to them' or 'help someone else' = A1."
-  - "A1 vs L2: relationships as belonging or contribution = A1; relationships as a source of meaning = L2."
-  - "A2 vs C2: naming the feeling of not being good enough = A2; arguing that the belief is wrong = C2. Both can be 1."
-  - "A4 vs C2: stopping oneself before repeating an old habit = A4; catching or testing a negative thought = C2."
-  - "C1 vs L2: an activity suggested to feel better = C1; meaning found through work or deeds = L2."
-  - "L3 vs generic acceptance: 'it takes time to accept this' = no code; choosing how to face what cannot be changed = L3."
+  - "M13 vs M20 vs M24: offers another explanation = M13; asks what supports or contradicts a belief = M20; says or asks whether a belief or piece of reasoning is wrong = M24. Several can be 1."
+  - "M8 vs M19: explains how to do something = M8; tells them to do or stop something = M19. Both can be 1."
+  - "M19 vs M26: M26 when the change concerns a relationship, M19 when it is a specific behaviour. 'Call your sister this week' = both."
+  - "M27 vs M30: looking at how a relationship works = M27; saying the problem comes from relationships = M30."
+  - "M2 vs M30: earlier life explains the present = M2; relationships explain the problem = M30. Both can be 1."
+  - "M3 vs M11: how things can get better or what the person can do = M3; how hard or understandable it is = M11. Both can be 1."
+  - "M4 vs M11: 'it sounds like you feel stuck between leaving and staying' = M4; 'I'm sorry you feel stuck' = M11."
+  - "M4 vs M12: repeats what the person already said = M4; adds a purpose they did not mention = M12."
+  - "M5 vs M21: what they feel = M5; what it means to them = M21."
+  - "M5 vs M29: naming a feeling = M5; noticing it without judging = M29."
+  - "M12 vs X1: what the behaviour does for this person = M12; a general fact about it = X1. Both can be 1."
+  - "M3 and M11 vs M28: encouragement alone = M3; acceptance alone = M11; accepting the person as they are AND encouraging change = M28."

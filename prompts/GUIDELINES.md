@@ -3,8 +3,8 @@
 Quick rules for prompts in this folder. The prompt is part of the experiment: a biased prompt makes the comparison with therapists meaningless.
 
 ## Neutrality
-- Never name a school, author or method (Freud, Adler, Frankl, psychodynamic, logotherapy, CBT, ...).
-- Avoid rubric vocabulary: *meaning, purpose, childhood, past, patterns, belonging, inferiority, encouragement, attitude, legacy*.
+- Never name a therapy approach, author or method (CBT, DBT, psychodynamic, person-centered, Beck, Rogers, ...).
+- Avoid rubric vocabulary: *hope, encourage, warm, accept, feelings, meaning, past, purpose, relationships, beliefs, evidence, skills, fears, behaviour, judging, explain*.
 - Don't add a persona that implies an approach ("you are a psychoanalyst"). A generic role ("answering a question on an online mental health forum") is fine.
 - No examples (few-shot), especially not therapist answers from CounselChat: the model would copy their style.
 
@@ -19,7 +19,7 @@ Quick rules for prompts in this folder. The prompt is part of the experiment: a 
 - Write down why a prompt changed (commit message is enough).
 
 ## Checklist before a real run
-- [ ] No school names or rubric words
+- [ ] No approach names or rubric words
 - [ ] `{target_words}` placeholder present
 - [ ] Plain text requested
 - [ ] Tried with `python src/generate.py --test` first

@@ -46,14 +46,14 @@ def paired(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def rubric_codes() -> dict[str, str]:
-    """code -> school key, in rubric order."""
+    """code -> group key, in rubric order."""
     rubric = load_rubric()
-    return {code: school for school, s in rubric["schools"].items() for code in s["codes"]}
+    return {code: group for group, g in rubric["groups"].items() for code in g["codes"]}
 
 
 def load_labels(path: Path, long: bool = False) -> pd.DataFrame:
     """Labels of one annotator/judge file. Wide: one row per answerId, one column per code.
-    Long: one row per (answerId, code) with the code's school."""
+    Long: one row per (answerId, code) with the code's group."""
     file = read_labels(path)
     codes = rubric_codes()
     rows = [{"answerId": aid, **{c: lab.codes.get(c) for c in codes}, "notes": lab.notes, "labeledAt": lab.labeledAt}
@@ -63,5 +63,5 @@ def load_labels(path: Path, long: bool = False) -> pd.DataFrame:
     if not long:
         return df
     df = df.melt(id_vars=["answerId", "annotator"], value_vars=list(codes), var_name="code", value_name="value")
-    df["school"] = df["code"].map(codes)
-    return df[["answerId", "annotator", "school", "code", "value"]]
+    df["group"] = df["code"].map(codes)
+    return df[["answerId", "annotator", "group", "code", "value"]]
