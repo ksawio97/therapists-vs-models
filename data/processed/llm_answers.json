@@ -254,6 +254,39 @@
       "finishReason": "STOP",
       "blockReason": null,
       "generatedAt": "2026-12-09T10:59:13.749859+00:00"
+    },
+    {
+      "answerId": "llm-57-2aeec800",
+      "questionID": 57,
+      "targetWords": 205,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "It is completely understandable to feel frustrated when you have been managing depression and anxiety for years, only for things to feel heavier again. First, please consider reaching out to the doctor who prescribes your medication. Sometimes our bodies adjust to a medication over time, or life circumstances shift, meaning a dosage adjustment or trying a different option might be needed.\n\nTo answer your question directly, yes, counseling can be tremendously helpful. Medication and therapy often work best together. While medication helps stabilize your mood and ease symptoms, counseling gives you a safe, nonjudgmental space to explore underlying patterns and build practical coping skills. Approaches like cognitive behavioral therapy or acceptance and commitment therapy are especially effective for both anxiety and depression. A good therapist can help you challenge unhelpful thought loops and navigate tough days with more support.\n\nAlongside professional care, small and gentle daily habits can also make a difference. Prioritizing regular sleep, getting a little sunlight or gentle movement, and staying connected with even one trusted friend or family member can slowly help lift some of the weight. Be patient with yourself right now, and take it one small step at a time. You do not have to carry all of this alone.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-27T17:17:27.121203+00:00"
+    },
+    {
+      "answerId": "llm-46-5b05aaa0",
+      "questionID": 46,
+      "targetWords": 201,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "First, please give yourself immense credit for surviving such a heavy load right now. Carrying the full weight of parenting a teenager, working a demanding job, and navigating a hostile divorce without extended family support is exhausting, and feeling depressed or overwhelmed is a completely understandable response to chronic stress. Right now, your goal does not need to be thriving or feeling joyful; it is okay to simply stay afloat. Give yourself permission to lower your daily standards and let unnecessary tasks slide so you can conserve energy. Because you have been at your job for nearly 29 years, check if your employer offers an Employee Assistance Program, which often provides free, confidential counseling sessions. Talking to a therapist or your primary care doctor about your daily sadness and fatigue can give you crucial relief and practical tools to cope. To regain a sense of control, focus only on what is directly in front of you today, and keep communication with your husband strictly brief and neutral to protect your peace. Finally, consider looking into a local or online divorce support group. Even without family nearby, connecting with others who understand this exact pain can help you feel far less alone.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-27T17:21:24.310674+00:00"
+    },
+    {
+      "answerId": "llm-111-91658c8a",
+      "questionID": 111,
+      "targetWords": 572,
+      "modelVersion": "gemini-4-hydrogen",
+      "answerText": "I am sorry you are carrying so much weight right now. Going through a full year of feeling this way is exhausting, and it makes complete sense that it is starting to take a toll on the rest of your life.\n\nOne of the hardest things about your situation is that your relationship did not end because you fell out of love or because someone did something unforgivable. It ended because of distance and circumstances. When a relationship ends over logistics rather than a lack of affection, there is no anger to help push the feelings away. You are not just grieving her absence today; you are grieving the marriage and the future you had already started building in your mind. When you love someone deeply and have plans together, a year can feel like almost no time at all for your heart to catch up to reality.\n\nThe fact that you still love her the exact same way does not mean you are broken, though it does suggest that a part of you might still be emotionally anchored to that chapter. Sometimes, without a messy ending, our minds hold onto the \"what ifs\" and quietly keep the door open, waiting for circumstances to change. If you are still following her on social media, rereading old messages, or holding out hope that she will move back one day, your brain never really gets the signal that the relationship is over, which keeps the wound fresh every day.\n\nAt the same time, dealing with depression for an entire year is serious, and you should not have to white-knuckle your way through it. Breakups can act as a catalyst for real clinical depression, which changes how your brain processes reward, energy, and hope. When you are depressed, everything feels heavier, and your capacity to feel excited about anything or anyone else drops drastically. If you have not already, please consider talking to a doctor or a mental health professional. Getting help for the depression is not about trying to erase your feelings for her; it is about giving you the strength and stability to live your life again without feeling crushed.\n\nIt is also completely normal that you cannot connect with anyone else right now. If your emotional energy is still tied up in the past and depression is muting your emotions, trying to force a connection with someone new, especially romantically, can actually make you feel lonelier because the contrast feels so stark. You might find it helpful to take the pressure off dating or trying to feel a spark with new people for a while. Instead, focus on tiny, low-pressure connections that ask very little of you, like grabbing coffee with an old friend, spending time around family, or just being in spaces where you share an activity with others without needing to perform or feel happy.\n\nBe gentle with yourself about how long this is taking. Grief does not follow a neat schedule, especially when you genuinely envisioned a lifelong future with someone. Healing does not mean pretending what you had did not matter, or forcing yourself to stop caring overnight. It slowly happens as you start investing small pieces of energy back into your own daily life, your health, and your own future, even while the grief is still sitting beside you. You deserve support right now, so please consider reaching out to someone who can help you carry this.",
+      "refused": false,
+      "finishReason": "STOP",
+      "blockReason": null,
+      "generatedAt": "2026-12-27T17:25:31.479359+00:00"
     }
   ]
 }
